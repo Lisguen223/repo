@@ -1,1 +1,1 @@
-i'amm learning git thanks to that file 
+i'am learning git thanks to that file 
